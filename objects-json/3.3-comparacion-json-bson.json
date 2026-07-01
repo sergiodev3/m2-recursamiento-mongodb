@@ -1,0 +1,67 @@
+{
+    
+    "ejemplo_json":{
+        "descripcion": "Ejemplo de un documento JSON con varios tipos de datos y estructuras anidadas",
+        "datos": {
+            "nombre": "Carlos López",
+            "edad": 30,
+            "activo": true,
+            "hobbies": ["fútbol", "cocina", "viajar"],
+            "direccion": {
+                "calle": "Calle Falsa 123",
+                "ciudad": "Ciudad de México",
+                "pais": "México"
+            },
+            "contacto": null
+        },
+        "nota": "Este ejemplo muestra cómo JSON puede representar diferentes tipos de datos y estructuras complejas"
+    },
+
+    "ejemplo_docuemento_mongodb":{
+        "descripcion": "Ejemplo de un documento típico en MongoDB, que utiliza BSON internamente",
+        "datos": {
+            "_id": "507f1f77bcf86cd799439011",
+            "producto": "Smartphone Samsung Galaxy S21",
+            "precio": 799.99,
+            "disponible": true,
+            "categorias": ["electrónica", "móviles", "smartphones"],
+            "especificaciones": {
+                "procesador": "Exynos 2100",
+                "ram": "8GB",
+                "almacenamiento": "128GB",
+                "pantalla": "6.2 pulgadas",
+                "bateria": "4000mAh"
+            },
+            "fecha_creacion": "2026-02-29T10:00:00Z",
+            "reviews": [
+                {
+                    "usuario": "techlover",
+                    "comentario": "Excelente rendimiento y cámara"
+                }
+            ]
+        }
+    },
+    
+  "diferencias_json_vs_bson": {
+    "json": {
+      "formato": "Texto plano legible",
+      "tipos": "6 tipos básicos (String, Number, Object, Array, Boolean, Null)",
+      "tamaño": "Más grande (texto)",
+      "velocidad": "Más lento de parsear",
+      "uso": "Intercambio de datos, APIs REST, configuración"
+    },
+    "bson": {
+      "formato": "Binario (no legible directamente)",
+      "tipos": "Más de 20 tipos (Date, ObjectId, Int32, Int64, Binary, Timestamp, etc.)",
+      "tamaño": "Más compacto (binario)",
+      "velocidad": "Más rápido de parsear y procesar",
+      "uso": "MongoDB, almacenamiento interno de documentos"
+    },
+    "ejemplo_conversion": {
+      "json_fecha": "2026-02-16",
+      "bson_fecha_seria": "ISODate('2026-02-16T00:00:00Z')",
+      "json_id": "507f1f77bcf86cd799439011",
+      "bson_id_seria": "ObjectId('507f1f77bcf86cd799439011')"
+    }
+  }
+}
